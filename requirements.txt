@@ -1,0 +1,15 @@
+Binaries / tools:
+- subfinder
+- assetfinder
+- massdns
+- httpx
+- dnsx
+- katana
+- hakrawler
+- gau
+- waybackurls
+- jq
+- unfurl
+- cdn-ranges
+- python3
+- curl
